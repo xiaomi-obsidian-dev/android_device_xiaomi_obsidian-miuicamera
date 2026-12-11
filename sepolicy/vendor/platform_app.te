@@ -1,0 +1,6 @@
+get_prop(platform_app_all, vendor_xiaomi_camera_prop)
+
+typeattribute platform_app halclientdomain;
+typeattribute platform_app hal_camera_client;
+typeattribute platform_app_36 halclientdomain;
+typeattribute platform_app_36 hal_camera_client;
