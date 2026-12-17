@@ -89,7 +89,7 @@ blob_fixups: blob_fixups_user_type = {
     'system_ext/lib64/libcamera_ispinterface_jni.xiaomi.so': blob_fixup()
         .binary_regex_replace(
             rb'\xe3\x03\x1f\x2a\x08\xad\x40\xf9',
-            b'\xe3\x03\x1f\x2a\x08\x5d\x40\xf9',
+            b'\xe3\x03\x1f\x2a\x08\xa9\x40\xf9',
         ),
     'system_ext/lib64/vendor.mediatek.hardware.camera.isphal-V1-ndk.so': blob_fixup()
         .replace_needed(
